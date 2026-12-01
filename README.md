@@ -1,4 +1,4 @@
-<!-- ===================== HEADER ===================== -->
+ <!-- ===================== HEADER ===================== -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0e75b6,100:7c3aed&amp;height=200&amp;section=header&amp;text=Muhammad%20Arslan%20Sarwar&amp;fontSize=42&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=36&amp;desc=Full%20Stack%20Developer%20%7C%20AI%20Integrations&amp;descAlignY=58&amp;descSize=18" alt="header" />
 <div align="center">
 <a href="https://arslan-sarwar-dev.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=900&amp;color=0E75B6&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=AI+augmented+Full+Stack+Developer;Building+LLM+apps%2C+RAG+pipelines+%26+tool-calling+agents;React+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+NestJS+%E2%80%A2+FastAPI;Open+to+remote+opportunities+worldwide" alt="Typing SVG" /></a>
@@ -83,11 +83,11 @@
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🐾 Cuddle Clones: Order Management</h3>
-      <p>Syncs 500+ daily Shopify orders via webhooks, with BullMQ queues, Casbin RBAC admin dashboard, Twilio SMS and ShipStation fulfilment. Built for a US client.</p>
-      <p><b>Stack:</b> NestJS · Next.js · PostgreSQL · BullMQ · AWS · Docker</p>
-      <sub>Private client project</sub>
+  <td width="50%" valign="top">
+      <h3>👗 Noor Boutique: Bilingual E-commerce</h3>
+      <p>English/Arabic (RTL) storefront with multi-currency, advanced filtering, discounts and a customer loyalty program.</p>
+      <p><b>Stack:</b> Next.js · Node.js · Tailwind CSS · i18n</p>
+      <a href="https://github.com/Arslan6473/YOUR-REPO">Repo</a> • <a href="#">Live demo</a>
     </td>
     <td width="50%" valign="top">
       <h3>🧺 FreshBox Pro: On-Demand Laundry</h3>
@@ -96,19 +96,7 @@
       <a href="https://github.com/Arslan6473/YOUR-REPO">Repo</a> • <a href="#">Live demo</a>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>👗 Noor Boutique: Bilingual E-commerce</h3>
-      <p>English/Arabic (RTL) storefront with multi-currency, advanced filtering, discounts and a customer loyalty program.</p>
-      <p><b>Stack:</b> Next.js · Node.js · Tailwind CSS · i18n</p>
-      <a href="https://github.com/Arslan6473/YOUR-REPO">Repo</a> • <a href="#">Live demo</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📄 PagesFlow</h3>
-      <p>Side project: a Notion-style workspace and publishing platform.</p>
-      <a href="https://github.com/Arslan6473/YOUR-REPO">Repo</a> • <a href="#">Live demo</a>
-    </td>
-  </tr>
+
 </table>
 <hr>
 <h2>📊 GitHub Analytics</h2>
