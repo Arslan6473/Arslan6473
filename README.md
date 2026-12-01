@@ -1,4 +1,4 @@
- <!-- ===================== HEADER ===================== -->
+<!-- ===================== HEADER ===================== -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0e75b6,100:7c3aed&amp;height=200&amp;section=header&amp;text=Muhammad%20Arslan%20Sarwar&amp;fontSize=42&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=36&amp;desc=Full%20Stack%20Developer%20%7C%20AI%20Integrations&amp;descAlignY=58&amp;descSize=18" alt="header" />
 <div align="center">
 <a href="https://arslan-sarwar-dev.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=900&amp;color=0E75B6&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=AI+augmented+Full+Stack+Developer;Building+LLM+apps%2C+RAG+pipelines+%26+tool-calling+agents;React+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+NestJS+%E2%80%A2+FastAPI;Open+to+remote+opportunities+worldwide" alt="Typing SVG" /></a>
@@ -83,20 +83,19 @@
     </td>
   </tr>
   <tr>
-  <td width="50%" valign="top">
-      <h3>👗 Noor Boutique: Bilingual E-commerce</h3>
-      <p>English/Arabic (RTL) storefront with multi-currency, advanced filtering, discounts and a customer loyalty program.</p>
-      <p><b>Stack:</b> Next.js · Node.js · Tailwind CSS · i18n</p>
-      <a href="https://github.com/Arslan6473/YOUR-REPO">Repo</a> • <a href="#">Live demo</a>
-    </td>
     <td width="50%" valign="top">
       <h3>🧺 FreshBox Pro: On-Demand Laundry</h3>
       <p>Stripe subscription plans, order tracking, a rider panel for pickup and drop-off, and real-time customer–rider chat.</p>
       <p><b>Stack:</b> Next.js · Node.js · MongoDB · Stripe · WebSockets</p>
       <a href="https://github.com/Arslan6473/YOUR-REPO">Repo</a> • <a href="#">Live demo</a>
     </td>
+    <td width="50%" valign="top">
+      <h3>👗 Noor Boutique: Bilingual E-commerce</h3>
+      <p>English/Arabic (RTL) storefront with multi-currency, advanced filtering, discounts and a customer loyalty program.</p>
+      <p><b>Stack:</b> Next.js · Node.js · Tailwind CSS · i18n</p>
+      <a href="https://github.com/Arslan6473/YOUR-REPO">Repo</a> • <a href="#">Live demo</a>
+    </td>
   </tr>
-
 </table>
 <hr>
 <h2>📊 GitHub Analytics</h2>
@@ -114,21 +113,6 @@
 <img src="https://github-profile-trophy.vercel.app/?username=arslan6473&amp;theme=tokyonight&amp;no-frame=true&amp;no-bg=true&amp;column=7&amp;margin-w=10" />
 </div>
 </details>
-<hr>
-<h2>🐍 Contribution Snake</h2>
- 
-<!--
-  Optional: needs a GitHub Action. Add .github/workflows/snake.yml using
-  Platane/snk (https://github.com/Platane/snk) and it will generate this image.
-  Remove this section if you don't want to set it up.
--->
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arslan6473/Arslan6473/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Arslan6473/Arslan6473/output/github-contribution-grid-snake.svg" />
-  <img alt="snake" src="https://raw.githubusercontent.com/Arslan6473/Arslan6473/output/github-contribution-grid-snake.svg" />
-</picture>
-</div>
 <hr>
 <h2>🤝 Let's Connect</h2>
  
