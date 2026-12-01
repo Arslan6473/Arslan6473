@@ -1,110 +1,129 @@
-# 👋 Hi, I'm Muhammad Arslan Sarwar
-
+<!-- ===================== HEADER ===================== -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:7c3aed&height=200&section=header&text=Muhammad%20Arslan%20Sarwar&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Engineer%20%7C%20AI%20Integrations&descAlignY=58&descSize=18" alt="header" />
 <div align="center">
-  <h3>Full Stack Software Engineer | JavaScript & Python | AI Integrations</h3>
-  <p>Building scalable web applications, intuitive user experiences, and AI-powered solutions.</p>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=0E75B6&center=true&vCenter=true&width=700&lines=Building+scalable+web+applications;Shipping+AI-powered+products+with+LLMs+%26+RAG;React+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+NestJS+%E2%80%A2+Python;A+philomath+who+loves+solving+real+problems)](https://arslan-sarwar-6c.vercel.app)
+ 
+<a href="https://arslan-sarwar-6c.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://linkedin.com/in/arslan-sarwar64/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:Arslansarwarwebdev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<img src="https://komarev.com/ghpvc/?username=arslan6473&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+ 
 </div>
-
-<p align="center">
-  <a href="https://arslan-sarwar-6c.vercel.app">Portfolio</a> •
-  <a href="https://linkedin.com/in/arslan-sarwar64/">LinkedIn</a> •
-  <a href="mailto:Arslansarwarwebdev@gmail.com">Email</a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=arslan6473&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
-
 ---
-
-### 🚀 About Me
-
-I'm a Full Stack Software Engineer passionate about building modern, reliable, and scalable web applications.
-
-- 💻 Working across frontend and backend ecosystems with JavaScript and Python.
-- ⚛️ Building modern web apps with React, Next.js, Node.js and NestJS.
-- 🤖 Integrating AI, LLMs, RAG pipelines and intelligent application features.
-- 🗄️ Working with SQL and NoSQL databases and RESTful APIs.
-- ☁️ Exploring cloud infrastructure, AWS and modern deployment workflows.
-- 📚 A philomath who enjoys learning, experimenting and solving real-world problems.
-
+ 
+## 🧑‍💻 About Me
+ 
+```js
+const arslan = {
+  role: "Full Stack Software Engineer",
+  languages: ["JavaScript", "TypeScript", "Python"],
+  currentlyBuilding: ["AI-powered apps", "RAG pipelines", "PagesFlow"],
+  currentlyLearning: ["Cloud architecture on AWS", "Advanced LLM agents"],
+  funFact: "A philomath — I learn by building things.",
+  openTo: ["Full-time roles", "Freelance", "Open-source collabs"],
+};
+```
+ 
+- ⚛️ Modern web apps with **React, Next.js, Node.js & NestJS**
+- 🤖 **LLMs, LangChain & RAG** pipelines that ship to production
+- 🗄️ SQL + NoSQL databases and clean, well-documented REST APIs
+- ☁️ AWS, Docker and CI/CD deployment workflows
 ---
-
-### 🛠️ Tech Stack
-
-#### Frontend
-<p>
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-<img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-<img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" />
-<img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white" />
-<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
-</p>
-
-#### Backend & APIs
-<p>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-<img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=swagger&logoColor=white" />
-</p>
-
-#### AI & Integrations
-<p>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/RAG-FF6F00?style=for-the-badge&logoColor=white" />
-</p>
-
-#### Databases
-<p>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-</p>
-
-#### Tools & Platforms
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-<img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" />
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-</p>
-
+ 
+## 🛠️ Tech Stack
+ 
+<div align="center">
+| | |
+|---|---|
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,vue,ts,js,tailwind,redux,sass,bootstrap,html,css" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,fastapi,flask" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mongodb,postgres,firebase,redis" /> |
+| **DevOps & Cloud** | <img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,githubactions" /> |
+| **Testing & Design** | <img src="https://skillicons.dev/icons?i=jest,figma" /> |
+| **AI** | <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" /> <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" /> <img src="https://img.shields.io/badge/RAG-FF6F00?style=for-the-badge&logoColor=white" /> |
+ 
+</div>
 ---
-
-### 🤝 Connect With Me
-
-<p align="left">
-  <a href="https://linkedin.com/in/arslan-sarwar64/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://arslan-sarwar-6c.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="mailto:Arslansarwarwebdev@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
+ 
+## 🚀 Featured Projects
+ 
+<!-- Replace the links and descriptions with your real repos. Add 4–6 pinned repos too. -->
+ 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📄 PagesFlow</h3>
+      <p>Notion-style workspace and publishing platform.</p>
+      <p><b>Stack:</b> Next.js · TypeScript · PostgreSQL</p>
+      <a href="https://github.com/arslan6473/YOUR-REPO">Repo</a> • <a href="#">Live demo</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 AI Project Name</h3>
+      <p>RAG-based assistant that answers questions over private documents.</p>
+      <p><b>Stack:</b> LangChain · OpenAI · FastAPI · Vector DB</p>
+      <a href="https://github.com/arslan6473/YOUR-REPO">Repo</a> • <a href="#">Live demo</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛒 Full Stack Project</h3>
+      <p>One-line description with the problem it solves.</p>
+      <p><b>Stack:</b> MERN · Redux · Stripe</p>
+      <a href="https://github.com/arslan6473/YOUR-REPO">Repo</a> • <a href="#">Live demo</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚙️ Another Project</h3>
+      <p>One-line description with the problem it solves.</p>
+      <p><b>Stack:</b> NestJS · PostgreSQL · Docker</p>
+      <a href="https://github.com/arslan6473/YOUR-REPO">Repo</a> • <a href="#">Live demo</a>
+    </td>
+  </tr>
+</table>
 ---
-
-### ⚡ Beyond Coding
-
-- 🌌 Exploring new technologies
-- 🛠️ Building side projects
-- 🎵 Listening to music
-- 🧠 Learning something new whenever I can
-
+ 
+## 📊 GitHub Analytics
+ 
+<div align="center">
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=arslan6473&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arslan6473&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<img src="https://streak-stats.demolab.com?user=arslan6473&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=arslan6473&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+</div>
+<details>
+<summary>🏆 Trophies</summary>
+<br>
+<div align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=arslan6473&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" />
+</div>
 </details>
+---
+ 
+## 🐍 Contribution Snake
+ 
+<!--
+  Optional: needs a GitHub Action. Add .github/workflows/snake.yml using
+  Platane/snk (https://github.com/Platane/snk) and it will generate this image.
+  Remove this section if you don't want to set it up.
+-->
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arslan6473/arslan6473/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arslan6473/arslan6473/output/github-contribution-grid-snake.svg" />
+  <img alt="snake" src="https://raw.githubusercontent.com/arslan6473/arslan6473/output/github-contribution-grid-snake.svg" />
+</picture>
+</div>
+---
+ 
+## 🤝 Let's Connect
+ 
+<div align="center">
+I'm open to full stack and AI engineering opportunities. If you're building something interesting, let's talk.
+ 
+<a href="https://arslan-sarwar-6c.vercel.app"><img src="https://img.shields.io/badge/View_Portfolio-0e75b6?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://linkedin.com/in/arslan-sarwar64/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:Arslansarwarwebdev@gmail.com"><img src="https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+ 
+</div>
+<br>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:0e75b6&height=120&section=footer" alt="footer" />
+ 
