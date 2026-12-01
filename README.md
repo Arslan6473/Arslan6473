@@ -10,10 +10,9 @@
  
 </div>
 <hr>
-## 🧑‍💻 About Me
+<h2>🧑‍💻 About Me</h2>
  
-```js
-const arslan = {
+<pre><code>const arslan = {
   role: "Full Stack Software Engineer",
   languages: ["JavaScript", "TypeScript", "Python"],
   currentlyBuilding: ["AI-powered apps", "RAG pipelines", "PagesFlow"],
@@ -21,28 +20,29 @@ const arslan = {
   funFact: "A philomath — I learn by building things.",
   openTo: ["Full-time roles", "Freelance", "Open-source collabs"],
 };
-```
+</code></pre>
  
-- ⚛️ Modern web apps with **React, Next.js, Node.js &amp; NestJS**
-- 🤖 **LLMs, LangChain &amp; RAG** pipelines that ship to production
-- 🗄️ SQL + NoSQL databases and clean, well-documented REST APIs
-- ☁️ AWS, Docker and CI/CD deployment workflows
+<ul>
+  <li>⚛️ Modern web apps with <b>React, Next.js, Node.js &amp; NestJS</b></li>
+  <li>🤖 <b>LLMs, LangChain &amp; RAG</b> pipelines that ship to production</li>
+  <li>🗄️ SQL + NoSQL databases and clean, well-documented REST APIs</li>
+  <li>☁️ AWS, Docker and CI/CD deployment workflows</li>
+</ul>
 <hr>
-## 🛠️ Tech Stack
+<h2>🛠️ Tech Stack</h2>
  
 <div align="center">
-| | |
-|---|---|
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,vue,ts,js,tailwind,redux,sass,bootstrap,html,css" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,fastapi,flask" /> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=mongodb,postgres,firebase,redis" /> |
-| **DevOps &amp; Cloud** | <img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,githubactions" /> |
-| **Testing &amp; Design** | <img src="https://skillicons.dev/icons?i=jest,figma" /> |
-| **AI** | <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&amp;logo=langchain&amp;logoColor=white" /> <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&amp;logo=openai&amp;logoColor=white" /> <img src="https://img.shields.io/badge/RAG-FF6F00?style=for-the-badge&amp;logoColor=white" /> |
- 
+<table>
+  <tr><td nowrap><b>Frontend</b></td><td><img src="https://skillicons.dev/icons?i=react,nextjs,vue,ts,js,tailwind,redux,sass,bootstrap,html,css" /></td></tr>
+  <tr><td nowrap><b>Backend</b></td><td><img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,fastapi,flask" /></td></tr>
+  <tr><td nowrap><b>Databases</b></td><td><img src="https://skillicons.dev/icons?i=mongodb,postgres,firebase,redis" /></td></tr>
+  <tr><td nowrap><b>DevOps &amp; Cloud</b></td><td><img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,githubactions" /></td></tr>
+  <tr><td nowrap><b>Testing &amp; Design</b></td><td><img src="https://skillicons.dev/icons?i=jest,figma" /></td></tr>
+  <tr><td nowrap><b>AI</b></td><td><img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&amp;logo=langchain&amp;logoColor=white" /> <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&amp;logo=openai&amp;logoColor=white" /> <img src="https://img.shields.io/badge/RAG-FF6F00?style=for-the-badge&amp;logoColor=white" /></td></tr>
+</table>
 </div>
 <hr>
-## 🚀 Featured Projects
+<h2>🚀 Featured Projects</h2>
  
 <!-- Replace the links and descriptions with your real repos. Add 4–6 pinned repos too. -->
  
@@ -77,7 +77,7 @@ const arslan = {
   </tr>
 </table>
 <hr>
-## 📊 GitHub Analytics
+<h2>📊 GitHub Analytics</h2>
  
 <div align="center">
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=arslan6473&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;count_private=true&amp;include_all_commits=true" />
@@ -93,7 +93,7 @@ const arslan = {
 </div>
 </details>
 <hr>
-## 🐍 Contribution Snake
+<h2>🐍 Contribution Snake</h2>
  
 <!--
   Optional: needs a GitHub Action. Add .github/workflows/snake.yml using
@@ -108,7 +108,7 @@ const arslan = {
 </picture>
 </div>
 <hr>
-## 🤝 Let's Connect
+<h2>🤝 Let's Connect</h2>
  
 <div align="center">
 I'm open to full stack and AI engineering opportunities. If you're building something interesting, let's talk.
